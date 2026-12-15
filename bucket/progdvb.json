@@ -1,13 +1,13 @@
 {
     "version": "7.80.2",
-    "description": "Universal DVB, IPTV and OTT player for Windows",
+    "description": "Free online TV, internet TV and radio player for Windows: watch live TV, IPTV/OTT, Stalker portal, Xtream Codes, M3U/M3U8 playlist, SAT>IP, DVB-S2/DVB-C/DVB-T2/ATSC tuners, EPG, catch-up, recordings, timeshift, HD/4K/UHD and HEVC (H265) playback.",
     "homepage": "https://www.progdvb.com/progdvb.html",
     "license": "Freeware",
     "notes": "Portable build repackaged from the official ProgDVB installer. Settings, channels and recordings are stored in the 'data' folder, which Scoop persists across updates.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/Prog1245/scoop-progdvb/releases/download/progdvb-v7.80.2/ProgDVB-7.80.2-x64.zip",
-            "hash": "d66298e33c9fb93c4fd9c9b6b7be78e5258174deae5e743a4728d48fb6cd3897"
+            "hash": "9234b31bffc1ac86af902423b528d1bef78d04c40d3eab1cdad7c38812dd2a13"
         }
     },
     "shortcuts": [
