@@ -7,7 +7,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Prog1245/scoop-progdvb/releases/download/progdvb-v7.80.2/ProgDVB-7.80.2-x64.zip",
-            "hash": "65a9530ebfeecfa6bba63aec14acef737cd88bb62c2e66a1a44f165164f60618"
+            "hash": "83593e7ee904081460205b2f3ebb299f19b81613693a6b1f218dbe09588332ca"
         }
     },
     "shortcuts": [
