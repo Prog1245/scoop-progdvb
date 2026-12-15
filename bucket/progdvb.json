@@ -7,17 +7,13 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Prog1245/scoop-progdvb/releases/download/progdvb-v7.80.2/ProgDVB-7.80.2-x64.zip",
-            "hash": "9234b31bffc1ac86af902423b528d1bef78d04c40d3eab1cdad7c38812dd2a13"
+            "hash": "d38a5abff2c9131c5f3c47e02c1f19d0567e498c2485b5a7c1c678cf17cf690f"
         }
     },
     "shortcuts": [
         [
             "ProgDvbNet.exe",
             "ProgDVB"
-        ],
-        [
-            "ProgTV2.exe",
-            "ProgTV"
         ],
         [
             "SkinEditor.exe",
