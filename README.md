@@ -28,3 +28,4 @@ workflow updates it automatically when a new version is published.
 - `.github/workflows/ci.yml` - manifest lint and Pester tests
 - `.github/workflows/excavator.yml` - automatic version updates
 - `bin/` - helper scripts (`checkver`, `checkurls`, `checkhashes`, `formatjson`)
+- `.gitignore`, `.gitattributes` - line ending and ignore rules
