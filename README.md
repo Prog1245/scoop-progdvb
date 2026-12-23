@@ -13,7 +13,7 @@ scoop install progdvb
 
 | Manifest | Version | Edition | Package |
 |----------|---------|---------|---------|
-| [`progdvb`](bucket/progdvb.json) | 7.80.2 | ProgDVB Free (64-bit) | `ProgDVB-7.80.2-x64.zip` |
+| [`progdvb`](bucket/progdvb.json) | 7.80.4 | ProgDVB Free (64-bit) | `ProgDVB-7.80.4-x64.zip` |
 
 The package is a portable build repackaged from the official ProgDVB NSIS
 installer. The installer payload is extracted with 7-Zip, `Installation.ini`
